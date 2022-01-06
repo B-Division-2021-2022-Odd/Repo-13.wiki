@@ -8,4 +8,4 @@
 |05|Flour Mixer Machine|Preperation of Dough|plywood,drill machine,nails,glue gun,hinges,DC motor,belt pulley,screwdriver,electric swtich,electric wires,soldering gun,vessel,water,J shape rod|conversion of electrical energy to mechanical energy|https://youtu.be/1YKDGMCDekY|207, Sujal|
 |06|Mixer Grinder|Making of Mixer Grinder DIY|2 plastic bowl,marker,cutter,DC motor,glue gun,ice cream bowl(plastic),nano electric switch,electric wires,bottle cap,blades,feviquik,charger,|conversion of electrical energy to mechanical energy|https://youtu.be/nYUMyKRIO8Y|207, Sujal|
 |07|Chemical Mixing Machine|For Mixing Chemicals|Base, Base support, Rotating Holder, Top Base, Middle Rack, Middle rack Holder, Top Rack, Chemical Picker|Convertion Of Electrical Energy To Mechanical Energy|https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRth7usfaHe0DsxbJDpGtg_Ns1OASoU66EfSw&usqp=CAU|260 , Preetham|
-|08|Snacks Mixing Machine|For Mixing Snacks|        |      |260, Preetham|
+|08|Snacks Mixing Machine|For Mixing Snacks|        |      |     |260, Preetham|
