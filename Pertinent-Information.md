@@ -1,4 +1,4 @@
-### Pertinent Information
+### Pertinent Information Table
 |Sl no.|Questions|Answers|Objectives/Constraints/Functions|
 |------|---------|-------|--------------------------------|
 |01|What type of products should be mixed?|Snacks|Objective|
